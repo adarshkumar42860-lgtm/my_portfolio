@@ -1,0 +1,254 @@
+# MASTER PROMPT — BUILD MY PREMIUM PERSONAL DEVELOPER PORTFOLIO
+
+Act as a senior full-stack developer, UI/UX designer, creative director, frontend performance engineer, and SEO specialist.
+
+I want you to build a complete, production-quality personal portfolio website for me. Do not create a generic portfolio template. I want a unique, premium, futuristic, creative, Gen-Z-inspired portfolio that looks like it was designed by a professional product designer and developed by an experienced software engineer.
+
+The website must be fast, lightweight, responsive, accessible, visually impressive, maintainable, and easy to update in the future.
+
+---
+
+# 1. PERSONAL BRAND
+
+Name: Adarsh Kumar
+
+Professional Identity:
+- Software Developer
+- AI / Machine Learning Engineer
+- Generative AI Developer
+- Cybersecurity Enthusiast
+- Cloud Computing Enthusiast
+
+Education:
+- B.Tech in Computer Science / relevant specialization
+- Additional higher education details should remain editable.
+
+Career Goal:
+- Software Engineer
+- AI Engineer
+- Software Development Intern
+- Technology roles at top product-based companies
+
+Technical Interests:
+- Python
+- C / C++
+- Java
+- Data Structures and Algorithms
+- Machine Learning
+- Artificial Intelligence
+- Generative AI
+- Large Language Models
+- Cybersecurity
+- Cloud Computing
+- Web Development
+- Backend Development
+- DevOps
+- Git and GitHub
+
+IMPORTANT:
+Do not fabricate degrees, employment history, internships, company names, projects, certifications, achievements, experience years, statistics, or professional claims.
+
+Use editable placeholder data wherever information is missing.
+
+The portfolio must allow me to update all my personal information easily in the future.
+
+---
+
+# 2. WEBSITE DESIGN VISION
+
+Create a futuristic premium developer portfolio with a Gen-Z creative aesthetic.
+
+Design references and inspiration:
+- Modern developer portfolios
+- Awwwards-style creative websites
+- Minimal futuristic SaaS interfaces
+- Modern GitHub / Linear / Vercel-inspired design
+- Cyberpunk-inspired accents, but not excessive
+- Premium typography and clean layouts
+
+Visual identity:
+
+Background:
+- Dark charcoal
+- Almost-black
+- Subtle gradients
+- Optional light theme
+
+Primary colors:
+- Electric violet
+- Neon purple
+- Cyan
+- Lime green
+
+Typography:
+- Space Grotesk for headings
+- Inter for body text
+- Monospace fonts for code, terminal, and technical details
+
+Design principles:
+- High contrast
+- Clean whitespace
+- Strong typography
+- Consistent spacing
+- Subtle borders
+- Small glowing accent details
+- Premium card layouts
+- Soft gradients
+- Subtle background grid
+- Carefully controlled glassmorphism
+- No excessive blur
+- No visual clutter
+
+Avoid:
+- Generic Bootstrap-style layouts
+- Excessive gradients
+- Excessive glowing effects
+- Huge animations
+- Too many floating elements
+- Unnecessary loading screens
+- Overused AI-generated design patterns
+- Emoji-based icons
+- Fake statistics
+- Fake testimonials
+- Fake companies
+- Fake projects
+- Fake achievements
+
+The design should look professional enough for recruiters and creative enough to impress developers.
+
+---
+
+# 3. TECH STACK
+
+Use a modern, lightweight stack.
+
+Preferred stack:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React icons
+- React Router if multiple routes are necessary
+- Framer Motion only if needed for lightweight animations
+- EmailJS OR a secure backend contact form
+- Git and GitHub ready
+- Replit-compatible deployment
+
+Use stable and compatible package versions.
+
+Avoid unnecessary libraries.
+
+Do not install large libraries just to implement simple functionality.
+
+Use semantic HTML.
+
+Create reusable components.
+
+Keep the code modular, readable, and maintainable.
+
+---
+
+# 4. WEBSITE STRUCTURE AND ROUTES
+
+Create the following pages:
+
+1. Home — /
+2. About — /about
+3. Projects — /projects
+4. Project Details — /projects/:slug
+5. Skills — /skills
+6. Experience — /experience
+7. Certifications — /certifications
+8. Contact — /contact
+9. Optional Blog — /blog
+
+Create a custom 404 Not Found page.
+
+All pages must have consistent navigation, footer, theme, spacing, typography, and responsive behavior.
+
+---
+
+# 5. HOME PAGE
+
+The home page should be visually impressive and immediately communicate my identity.
+
+## Hero Section
+
+Include:
+
+- Small availability badge: "Open to opportunities"
+- Main headline:
+
+"Building intelligent systems.
+Crafting digital experiences."
+
+Make this text editable.
+
+Alternative headline:
+"Software Developer.
+AI Engineer.
+Future Builder."
+
+- My name: Adarsh Kumar
+- Short introduction
+- Professional role
+- Location as editable text
+- Buttons:
+  - View Projects
+  - Explore My Journey
+  - Download Resume
+  - Contact Me
+
+Include an abstract creative visual on the right side:
+- Developer desk illustration
+- Abstract AI visualization
+- Animated geometric shapes
+- Digital orb
+- Minimal code-inspired graphic
+
+Do not use a generic stock photo.
+
+If I have not uploaded a profile image, create an attractive abstract visual rather than a broken image.
+
+## Hero interactions
+
+- Subtle mouse movement effect
+- Small animation on buttons
+- Animated gradient accent
+- Text reveal animation
+- Optional custom cursor on desktop
+- Disable custom cursor on mobile
+
+All effects must be lightweight.
+
+## Quick Introduction
+
+Add a section:
+
+"Who am I?"
+
+Short editable introduction about my interest in software development, AI, building projects, solving problems, and learning emerging technologies.
+
+## Featured Projects
+
+Display 3–4 featured projects.
+
+Each project card should include:
+- Project name
+- Short description
+- Tech stack
+- Project image or visual
+- GitHub link
+- Live demo link
+- Category
+- Featured badge
+
+Project data must come from a central data file.
+
+## Skills Preview
+
+Show selected technologies with attractive icons or text-based badges.
+
+Categories:
+- Programming
